@@ -1,0 +1,8 @@
+apiVersion: image.toolkit.fluxcd.io/v1
+kind: ImageRepository
+metadata:
+  name: flask-app
+  namespace: flux-system
+spec:
+  image: docker.io/yashpatil000/flux-flask-app
+  interval: 1m
