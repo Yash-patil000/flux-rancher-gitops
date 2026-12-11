@@ -284,10 +284,6 @@ For this lab, CoreDNS and metrics-server replicas were temporarily reduced to on
 
 [GitHub](https://github.com/Yash-patil000)
 
-## Acknowledgement
 
-Special thanks to my mentor, Ashutosh Sir, for his continuous guidance, support and encouragement throughout this hands-on learning journey.
-
----
 
 This project was implemented for practical learning and demonstration of cloud-native GitOps workflows.
