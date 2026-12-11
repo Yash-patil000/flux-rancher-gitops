@@ -1,0 +1,24 @@
+apiVersion: image.toolkit.fluxcd.io/v1beta2
+kind: ImageUpdateAutomation
+metadata:
+  name: flask-app
+  namespace: flux-system
+spec:
+  interval: 1m
+  sourceRef:
+    kind: GitRepository
+    name: flux-system
+  git:
+    checkout:
+      ref:
+        branch: biolabs
+    commit:
+      author:
+        email: flux-bot@example.com
+        name: flux-bot
+      messageTemplate: "chore: automated Flask image update"
+    push:
+      branch: biolabs
+  update:
+    path: ./
+    strategy: Setters
