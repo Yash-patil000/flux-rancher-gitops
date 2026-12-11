@@ -39,7 +39,7 @@ spec:
               mountPath: /etc/nginx/conf.d/default.conf
               subPath: nginx.conf
         - name: flask
-          image: docker.io/yashpatil000/flux-flask-app:develop-v1.8.0 # {"$imagepolicy":"flux-system:flask-app"}
+          image: docker.io/yashpatil000/flux-flask-app:develop-v1.9.0 # {"$imagepolicy":"flux-system:flask-app"}
           imagePullPolicy: IfNotPresent
           ports:
             - name: flask-http
