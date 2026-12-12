@@ -1,0 +1,50 @@
+NAMESPACE             NAME                                          READY   UP-TO-DATE   AVAILABLE   AGE
+cattle-fleet-system   deployment.apps/fleet-agent                   1/1     1            1           2d8h
+cattle-system         deployment.apps/cattle-cluster-agent          2/2     2            2           2d8h
+cattle-system         deployment.apps/rancher-webhook               1/1     1            1           2d8h
+external-dns          deployment.apps/external-dns                  1/1     1            1           2d12h
+flux-system           deployment.apps/helm-controller               1/1     1            1           35h
+flux-system           deployment.apps/image-automation-controller   1/1     1            1           35h
+flux-system           deployment.apps/image-reflector-controller    1/1     1            1           35h
+flux-system           deployment.apps/kustomize-controller          1/1     1            1           35h
+flux-system           deployment.apps/notification-controller       1/1     1            1           35h
+flux-system           deployment.apps/source-controller             1/1     1            1           35h
+kube-system           deployment.apps/coredns                       1/1     1            1           2d12h
+kube-system           deployment.apps/metrics-server                1/1     1            1           2d12h
+my-demo               deployment.apps/fluxdemo                      1/1     1            1           35h
+
+NAMESPACE             NAME                                               READY   STATUS    RESTARTS   AGE
+cattle-fleet-system   pod/fleet-agent-588bd58d66-zf7mm                   1/1     Running   0          2d8h
+cattle-system         pod/cattle-cluster-agent-9cb475744-626tl           1/1     Running   0          2d8h
+cattle-system         pod/cattle-cluster-agent-9cb475744-km4x7           1/1     Running   0          2d8h
+cattle-system         pod/rancher-webhook-7879d88dd4-8llm7               1/1     Running   0          2d8h
+external-dns          pod/external-dns-648694bc8c-484bx                  1/1     Running   0          2d12h
+flux-system           pod/helm-controller-6df68f5bfb-c996d               1/1     Running   0          35h
+flux-system           pod/image-automation-controller-86589b67b6-mmzlq   1/1     Running   0          35h
+flux-system           pod/image-reflector-controller-64bcd7b57b-x599b    1/1     Running   0          35h
+flux-system           pod/kustomize-controller-77f46867d7-ktl8c          1/1     Running   0          35h
+flux-system           pod/notification-controller-5cfcff6856-bpfzk       1/1     Running   0          35h
+flux-system           pod/source-controller-9479785b8-dlq4t              1/1     Running   0          35h
+kube-system           pod/aws-node-ntxxd                                 2/2     Running   0          2d11h
+kube-system           pod/aws-node-trr8z                                 2/2     Running   0          2d11h
+kube-system           pod/coredns-586869bb88-4n72p                       1/1     Running   0          2d12h
+kube-system           pod/eks-node-monitoring-agent-84cc7                1/1     Running   0          2d11h
+kube-system           pod/eks-node-monitoring-agent-l95j6                1/1     Running   0          2d11h
+kube-system           pod/eks-pod-identity-agent-bvnvh                   1/1     Running   0          2d11h
+kube-system           pod/eks-pod-identity-agent-t9fwb                   1/1     Running   0          2d11h
+kube-system           pod/kube-proxy-4v7g6                               1/1     Running   0          2d11h
+kube-system           pod/kube-proxy-68brc                               1/1     Running   0          2d11h
+kube-system           pod/metrics-server-67cc4b7d54-czlh2                1/1     Running   0          2d12h
+my-demo               pod/fluxdemo-8745c57c7-wwks2                       2/2     Running   0          34h
+
+NAMESPACE       NAME                                TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)                  AGE
+cattle-system   service/cattle-cluster-agent        ClusterIP   172.20.101.98    <none>        80/TCP,443/TCP           2d8h
+cattle-system   service/rancher-webhook             ClusterIP   172.20.231.141   <none>        443/TCP                  2d8h
+default         service/kubernetes                  ClusterIP   172.20.0.1       <none>        443/TCP                  2d12h
+external-dns    service/external-dns                ClusterIP   172.20.127.54    <none>        7979/TCP                 2d12h
+flux-system     service/notification-controller     ClusterIP   172.20.89.92     <none>        80/TCP,443/TCP           35h
+flux-system     service/source-controller           ClusterIP   172.20.215.225   <none>        80/TCP,443/TCP           35h
+flux-system     service/webhook-receiver            ClusterIP   172.20.226.180   <none>        80/TCP,443/TCP           35h
+kube-system     service/eks-extension-metrics-api   ClusterIP   172.20.135.165   <none>        443/TCP                  2d12h
+kube-system     service/kube-dns                    ClusterIP   172.20.0.10      <none>        53/UDP,53/TCP,9153/TCP   2d12h
+kube-system     service/metrics-server              ClusterIP   172.20.20.43     <none>        443/TCP                  2d12h

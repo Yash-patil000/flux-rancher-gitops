@@ -1,0 +1,3 @@
+INSTANCE-TYPE   ZONE          CPU     MEMORY      MAX-PODS
+t3.small        ap-south-1a   1930m   1466640Ki   11
+t3.small        ap-south-1b   1930m   1466640Ki   11

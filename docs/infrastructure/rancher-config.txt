@@ -1,0 +1,5 @@
+Image: rancher/rancher:v2.14.3
+Restart Policy: unless-stopped
+Privileged: true
+Ports: {"443/tcp":[{"HostIp":"","HostPort":"443"}],"80/tcp":[{"HostIp":"","HostPort":"80"}]}
+Persistent volume: rancher-data-v3:/var/lib/rancher

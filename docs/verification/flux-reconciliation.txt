@@ -1,0 +1,16 @@
+NAMESPACE  	NAME                     	REVISION          	SUSPENDED	READY	MESSAGE                                                                                                                                                                                                                                            
+flux-system	gitrepository/flux-system	main@sha1:af9d81bb	False    	False	failed to checkout and determine revision: unable to list remote for 'ssh://git@github.com/Yash-patil000/flux-rancher-gitops': ssh: handshake failed: ssh: unable to authenticate, attempted methods [none publickey], no supported methods remain	
+
+NAMESPACE  	NAME                     	LAST SCAN           	SUSPENDED	READY	MESSAGE                                                                                                             
+flux-system	imagerepository/flask-app	2026-12-12T05:30:44Z	False    	True 	successful scan: found 2 tags with checksum sha256:2f7e9e00f6fff8a96ad49244176c2a67fac24c99e3fe6962fb25f6c18814dca0	
+
+NAMESPACE  	NAME                 	IMAGE                                	TAG           	READY	MESSAGE                                                                                                                                                 
+flux-system	imagepolicy/flask-app	docker.io/yashpatil000/flux-flask-app	develop-v1.9.0	True 	Latest image tag for docker.io/yashpatil000/flux-flask-app resolved to develop-v1.9.0 (previously docker.io/yashpatil000/flux-flask-app:develop-v1.8.0)	
+
+NAMESPACE  	NAME                           	LAST RUN            	SUSPENDED	READY	MESSAGE                                                                                                                                                                                                                            
+flux-system	imageupdateautomation/flask-app	2026-12-12T05:28:40Z	False    	False	failed to checkout source: unable to list remote for 'ssh://git@github.com/Yash-patil000/flux-rancher-gitops': ssh: handshake failed: ssh: unable to authenticate, attempted methods [none publickey], no supported methods remain	
+
+NAMESPACE  	NAME                     	REVISION          	SUSPENDED	READY	MESSAGE                              
+flux-system	kustomization/flux-system	main@sha1:af9d81bb	False    	True 	Applied revision: main@sha1:af9d81bb	
+flux-system	kustomization/fluxdemo   	main@sha1:af9d81bb	False    	True 	Applied revision: main@sha1:af9d81bb	
+

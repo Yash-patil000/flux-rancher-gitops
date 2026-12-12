@@ -1,0 +1,15 @@
+{
+    "Name": "eks-rancher-cluster",
+    "Version": "1.35",
+    "Status": "ACTIVE",
+    "PlatformVersion": "eks.29",
+    "PublicEndpoint": true,
+    "PrivateEndpoint": true,
+    "ServiceNetwork": {
+        "serviceIpv4Cidr": "172.20.0.0/16",
+        "ipFamily": "ipv4",
+        "elasticLoadBalancing": {
+            "enabled": false
+        }
+    }
+}

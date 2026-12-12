@@ -1,0 +1,15 @@
+NAME                                          READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/helm-controller               1/1     1            1           35h
+deployment.apps/image-automation-controller   1/1     1            1           35h
+deployment.apps/image-reflector-controller    1/1     1            1           35h
+deployment.apps/kustomize-controller          1/1     1            1           35h
+deployment.apps/notification-controller       1/1     1            1           35h
+deployment.apps/source-controller             1/1     1            1           35h
+
+NAME                                               READY   STATUS    RESTARTS   AGE
+pod/helm-controller-6df68f5bfb-c996d               1/1     Running   0          35h
+pod/image-automation-controller-86589b67b6-mmzlq   1/1     Running   0          35h
+pod/image-reflector-controller-64bcd7b57b-x599b    1/1     Running   0          35h
+pod/kustomize-controller-77f46867d7-ktl8c          1/1     Running   0          35h
+pod/notification-controller-5cfcff6856-bpfzk       1/1     Running   0          35h
+pod/source-controller-9479785b8-dlq4t              1/1     Running   0          35h
